@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping website</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- font icon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- google font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Edu+AU+VIC+WA+NT+Hand:wght@400..700&family=Gilda+Display&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Karla:ital,wght@0,200..800;1,200..800&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Montserrat:ital,wght@0,500;1,500&family=Play:wght@400;700&family=Poppins:wght@100;200;300;400;500;600;700&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Rokkitt:ital,wght@0,100..900;1,100..900&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&family=Tajawal:wght@200;300;400;500;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        *{
+            font-family: "Karla", serif;
+        }
+    </style>
+</head>
+<body >
+<section class="sticky top-0 z-10">
+    <header class="text-center p-1 bg-rose-300">
+        <div>FREE SHIPPING ON ALL ORDERS OVER $75</div>
+    </header>
+    <nav class="px-10 bg-red-50">
+        <div class="flex justify-between items-center p-3 ">
+            <i class="fa-solid fa-magnifying-glass text-slate-500 mr-9"></i>
+            <h1 class="text-5xl">VelvEase</h1>
+            
+            <div class="mr-5 space-x-6 ">
+
+                <i class="fa-solid fa-heart relative text-lg hover:text-red-400" ><p class="absolute -top-1 -right-3 rounded-full text-xs px-1 bg-red-500 text-white">6</p></i>
+                <i class="fa-solid fa-bag-shopping relative  text-lg hover:text-red-400"><p class="absolute -top-1 -right-3 rounded-full text-xs px-1 bg-red-500 text-white">3</p></i>
+    
+            </div>
+    
+        </div>
+        <!-- next row -->
+        <div class="flex justify-center item-center p-3">
+            <ul class="flex space-x-9">
+                <li><a href="#home" class="hover:text-red-400">Home</a></li>
+                <li><a href="#shop" class="hover:text-red-400">Shop</a></li>
+                <li><a href="#new " class="hover:text-red-400">New Arrivals</a></li>
+                <li><a href="Login" class="hover:text-red-400">Login</a></li>
+            </ul>
+        </div>
+
+    </nav>
+</section>
+
+
+    <!-- banner -->
+    <section class="bg-red-50" id="home">
+        <div class=" flex justify-between px-20" >
+            <div class="pl=30 font-bold" style="margin-left: 100px; padding: 20px; font-size: 60px; padding-top: 150px; ">
+               <h1>Get up to 30% off</h1> 
+               <h1>on our New Arrivals</h1>
+               <button class="text-base bg-stone-950 text-white p-3 font-normal ml-3 hover:bg-red-400 ">Shop Collection</button>
+            </div>
+            <div class="relative ml=30">
+                <img  class=" " width="620px" height="738px" src="image/hero.png" alt="">
+            </div>
+        </div>
+    </section>
+
+    <!-- categories -->
+     <section class="m-10 pt-36" id="shop">
+        <div class="categories">
+            <h3 class="text-3xl mb-5 font-bold"><span class="text-rose-300 ">Popular </span>Categories</h3>
+            <div class="flex space-x-6 text-center font-bold">
+                <div class="px-2 pt-2 pb-4 border-2 border-solid border-red-50 rounded-2xl cursor-pointer transform transition duration-300 hover:scale-110 ">
+                    <img class="rounded-t-2xl" src="image/Screenshot 2025-01-19 213300.png" width="350px"  alt="">
+                    <h3 class="pt-2">T-Shirt</h3>
+                </div>
+
+                <div class="px-2 pt-2 pb-4 border-2 border-solid border-red-50 rounded-2xl cursor-pointer transform transition duration-300 hover:scale-110">
+                    <img class="rounded-t-2xl" src="image/Screenshot 2025-01-19 213820.png"  width="350px" alt="">
+                    <h3 class="pt-2">Bags</h3>
+                </div>
+
+                <div class="px-2 pt-2 pb-4 border-2 border-solid border-red-50 rounded-2xl cursor-pointer transform transition duration-300 hover:scale-110">
+                    <img class="rounded-t-2xl" src="image/Screenshot 2025-01-19 214926.png"  width="350px" alt="">
+                    <h3 class="pt-2">Watch</h3>
+                </div>
+
+                <div class="px-2 pt-2 pb-4 border-2 border-solid border-red-50 rounded-2xl cursor-pointer transform transition duration-300 hover:scale-110">
+                    <img class="rounded-t-2xl" src="image/Screenshot 2025-01-19 214226.png" width="350px" alt="">
+                    <h3 class="pt-2">Jeans</h3>
+                </div>
+
+                <div class="px-2 pt-2 pb-4 border-2 border-solid border-red-50 rounded-2xl cursor-pointer transform transition duration-300 hover:scale-110">
+                    <img class="rounded-t-2xl" src="image/Screenshot 2025-01-19 214044.png"  width="350px" alt="">
+                    <h3 class="pt-2">Shoes</h3>
+                </div>
+
+                <div class="px-2 pt-2 pb-4 border-2 border-solid border-red-50 rounded-2xl cursor-pointer transform transition duration-300 hover:scale-110">
+                    <img class="rounded-t-2xl" src="image/Screenshot 2025-01-19 213614.png" width="350px" alt="">
+                    <h3 class="pt-2">Jumpsuit</h3>
+                </div>
+            </div>
+        </div>
+
+     </section>
+
+     <!-- products -->
+
+     <section class="m-10">
+        <div class="flex space-x-5  ">
+            <span class="bg-red-100 px-3 py-1 border-2  text-black text-lg cursor-pointer">Featured</span>
+            <span class="bg-red-100 px-3 py-1 border-2  text-black text-lg cursor-pointer">Popular</span>
+            <span class="bg-red-100 px-3 py-1 border-2  text-black text-lg cursor-pointer">New Added</span>
+        </div>
+
+        <div>
+            <div class="flex space-x-9 my-10">
+                <div class="border-2 border-solid border-red-50 rounded-lg p-2 transform transition duration-300 hover:scale-110">
+                    <div class="relative">
+                        <img class="rounded-lg" src="image/Screenshot 2025-01-19 215205.png"  alt="">
+                        <p class="px-2 py-1 rounded-3xl text-sm bg-amber-300 text-white absolute top-1 left-1 ">20% OFF</p>
+                        
+                    </div>
+
+                    
+
+                    <div>
+                        <span class="text-slate-500 text-sm py-2">Clothing</span>
+                        <a href="">
+                            <h3 class="font-bold pb-1">Puff Sleeves Ruffles Top</h3>
+                        </a>
+
+                        <div class="text-amber-300 pb-1 text-xs">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+
+                        <div class="flex justify-between items-center pb-3">
+                            <div>
+                                <span class="font-bold text-red-900">$258.76 </span>
+                                <span class="text-slate-500 text-sm line-through">$268.85</span>
+                            </div>
+
+                            <a href="" aria-label="Add To Cart">
+                            <i class="fa-solid fa-bag-shopping p-2 rounded-full hover:bg-red-100"></i>
+                            </a>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="border-2 border-solid border-red-50 rounded-lg p-2 transform transition duration-300 hover:scale-110">
+                    <div class="relative">
+                        <img class="rounded-lg" src="image/Screenshot 2025-01-19 221407.png" width="300px" alt="">
+                        <p class="px-2 py-1 rounded-3xl text-sm bg-amber-300 text-white absolute top-1 left-1 ">10% OFF</p>
+                        
+                    </div>
+
+                    
+
+                    <div>
+                        <span class="text-slate-500 text-sm py-2">Clothing</span>
+                        <a href="">
+                            <h3 class="font-bold pb-1">Colorful Pattern Shirt</h3>
+                        </a>
+
+                        <div class="text-amber-300 pb-1 text-xs">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+
+                        <div class="flex justify-between items-center pb-3">
+                            <div>
+                                <span class="font-bold text-red-900">$268.76 </span>
+                                <span class="text-slate-500 text-sm line-through">$278.85</span>
+                            </div>
+
+                            <a href="" aria-label="Add To Cart">
+                            <i class="fa-solid fa-bag-shopping p-2 rounded-full hover:bg-red-100"></i>
+                            </a>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="border-2 border-solid border-red-50 rounded-lg p-2 transform transition duration-300 hover:scale-110">
+                    <div class="relative">
+                        <img class="rounded-lg" src="image/Screenshot 2025-01-19 215931.png" width="300px" alt="">
+                        <p class="px-2 py-1 rounded-3xl text-sm bg-amber-300 text-white absolute top-1 left-1 ">30% OFF</p>
+                        
+                    </div>
+
+                    
+
+                    <div>
+                        <span class="text-slate-500 text-sm py-2">Clothing</span>
+                        <a href="">
+                            <h3 class="font-bold pb-1">Colorful Pant</h3>
+                        </a>
+
+                        <div class="text-amber-300 pb-1 text-xs">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+
+                        <div class="flex justify-between items-center pb-3">
+                            <div>
+                                <span class="font-bold text-red-900">$220.7 </span>
+                                <span class="text-slate-500 text-sm line-through">$268.85</span>
+                            </div>
+
+                            <a href="" aria-label="Add To Cart">
+                            <i class="fa-solid fa-bag-shopping p-2 rounded-full hover:bg-red-100"></i>
+                            </a>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="border-2 border-solid border-red-50 rounded-lg p-2 transform transition duration-300 hover:scale-110">
+                    <div class="relative">
+                        <img class="rounded-lg" src="image/Screenshot 2025-01-19 220206.png" width="300px" alt="">
+                        <p class="px-2 py-1 rounded-3xl text-sm bg-amber-300 text-white absolute top-1 left-1 ">20% OFF</p>
+                        
+                    </div>
+
+                    
+
+                    <div>
+                        <span class="text-slate-500 text-sm py-2">Bag</span>
+                        <a href="">
+                            <h3 class="font-bold pb-1"> Textured Structured Sling Bag</h3>
+                        </a>
+
+                        <div class="text-amber-300 pb-1 text-xs">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+
+                        <div class="flex justify-between items-center pb-3">
+                            <div>
+                                <span class="font-bold text-red-900">$258.76 </span>
+                                <span class="text-slate-500 text-sm line-through">$268.85</span>
+                            </div>
+
+                            <a href="" aria-label="Add To Cart">
+                            <i class="fa-solid fa-bag-shopping p-2 rounded-full hover:bg-red-100"></i>
+                            </a>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="border-2 border-solid border-red-50 rounded-lg p-2 transform transition duration-300 hover:scale-110">
+                    <div class="relative">
+                        <img class="rounded-lg" src="image/Screenshot 2025-01-19 221850.png" width="300px" alt="">
+                        <p class="px-2 py-1 rounded-3xl text-sm bg-amber-300 text-white absolute top-1 left-1 ">20% OFF</p>
+                       
+                    </div>
+
+                    
+
+                    <div>
+                        <span class="text-slate-500 text-sm py-2">Clothing</span>
+                        <a href="">
+                            <h3 class="font-bold pb-1"> T-Shirt</h3>
+                        </a>
+
+                        <div class="text-amber-300 pb-1 text-xs">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+
+                        <div class="flex justify-between items-center pb-3">
+                            <div>
+                                <span class="font-bold text-red-900">$258.76 </span>
+                                <span class="text-slate-500 text-sm line-through">$268.85</span>
+                            </div>
+
+                            <a href="" aria-label="Add To Cart">
+                            <i class="fa-solid fa-bag-shopping p-2 rounded-full hover:bg-red-100"></i>
+                            </a>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                
+               
+
+                
+            </div>
+
+            <!-- next row -->
+            <div class="flex space-x-9 my-10">
+                <div class="border-2 border-solid border-red-50 rounded-lg p-2 transform transition duration-300 hover:scale-110">
+                    <div class="relative">
+                        <img class="rounded-lg" src="image/Screenshot 2025-01-19 223831.png" width="300px" alt="">
+                        <p class="px-2 py-1 rounded-lg text-sm bg-amber-300 text-white absolute top-1 left-1 ">20% OFF</p>
+                        
+                    </div>
+
+                    
+
+                    <div>
+                        <span class="text-slate-500 text-sm py-2">Clothing</span>
+                        <a href="">
+                            <h3 class="font-bold pb-1">Jean</h3>
+                        </a>
+
+                        <div class="text-amber-300 pb-1 text-xs">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+
+                        <div class="flex justify-between items-center pb-3">
+                            <div>
+                                <span class="font-bold text-red-900">$258.76 </span>
+                                <span class="text-slate-500 text-sm line-through">$268.85</span>
+                            </div>
+
+                            <a href="" aria-label="Add To Cart">
+                            <i class="fa-solid fa-bag-shopping p-2 rounded-full hover:bg-red-100"></i>
+                            </a>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="border-2 border-solid border-red-50 rounded-lg p-2 transform transition duration-300 hover:scale-110">
+                    <div class="relative">
+                        <img class="rounded-lg" src="image/Screenshot 2025-01-19 223557.png" width="300px" alt="">
+                        <p class="px-2 py-1 rounded-3xl text-sm bg-amber-300 text-white absolute top-1 left-1 ">10% OFF</p>
+                        
+                    </div>
+
+                    
+
+                    <div>
+                        <span class="text-slate-500 text-sm py-2">Clothing</span>
+                        <a href="">
+                            <h3 class="font-bold pb-1">Full Sleeve Top</h3>
+                        </a>
+
+                        <div class="text-amber-300 pb-1 text-xs">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+
+                        <div class="flex justify-between items-center pb-3">
+                            <div>
+                                <span class="font-bold text-red-900">$268.76 </span>
+                                <span class="text-slate-500 text-sm line-through">$278.85</span>
+                            </div>
+
+                            <a href="" aria-label="Add To Cart">
+                            <i class="fa-solid fa-bag-shopping p-2 rounded-full hover:bg-red-100"></i>
+                            </a>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="border-2 border-solid border-red-50 rounded-lg p-2 transform transition duration-300 hover:scale-110">
+                    <div class="relative">
+                        <img class="rounded-lg" src="image/Screenshot 2025-01-19 222426.png" width="300px" alt="">
+                        <p class="px-2 py-1 rounded-3xl text-sm bg-amber-300 text-white absolute top-1 left-1 ">30% OFF</p>
+                        
+                    </div>
+
+                    
+
+                    <div>
+                        <span class="text-slate-500 text-sm py-2">Clothing</span>
+                        <a href="">
+                            <h3 class="font-bold pb-1"> Mid-Rise Relaxed Pant</h3>
+                        </a>
+
+                        <div class="text-amber-300 pb-1 text-xs">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+
+                        <div class="flex justify-between items-center pb-3">
+                            <div>
+                                <span class="font-bold text-red-900">$220.7 </span>
+                                <span class="text-slate-500 text-sm line-through">$268.85</span>
+                            </div>
+
+                            <a href="" aria-label="Add To Cart">
+                            <i class="fa-solid fa-bag-shopping p-2 rounded-full hover:bg-red-100"></i>
+                            </a>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="border-2 border-solid border-red-50 rounded-lg p-2 transform transition duration-300 hover:scale-110">
+                    <div class="relative">
+                        <img class="rounded-lg" src="image/Screenshot 2025-01-19 222833.png" width="300px" alt="">
+                        <p class="px-2 py-1 rounded-3xl text-sm bg-amber-300 text-white absolute top-1 left-1 ">20% OFF</p>
+                        
+                    </div>
+
+                    
+
+                    <div>
+                        <span class="text-slate-500 text-sm py-2">Footwear</span>
+                        <a href="">
+                            <h3 class="font-bold pb-1">Solid Casual Kitten Heels</h3>
+                        </a>
+
+                        <div class="text-amber-300 pb-1 text-xs">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+
+                        <div class="flex justify-between items-center pb-3">
+                            <div>
+                                <span class="font-bold text-red-900">$258.76 </span>
+                                <span class="text-slate-500 text-sm line-through">$268.85</span>
+                            </div>
+
+                            <a href="" aria-label="Add To Cart">
+                            <i class="fa-solid fa-bag-shopping p-2 rounded-full hover:bg-red-100"></i>
+                            </a>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="border-2 border-solid border-red-50 rounded-lg p-2 transform transition duration-300 hover:scale-110">
+                    <div class="relative">
+                        <img class="rounded-lg" src="image/Screenshot 2024-12-29 224605.png" width="300px" alt="">
+                        <p class="px-2 py-1 rounded-3xl text-sm bg-amber-300 text-white absolute top-1 left-1 ">20% OFF</p>
+                        
+                    </div>
+
+                    
+
+                    <div>
+                        <span class="text-slate-500 text-sm py-2">Clothing</span>
+                        <a href="">
+                            <h3 class="font-bold pb-1">Casual T-Shirt</h3>
+                        </a>
+
+                        <div class="text-amber-300 pb-1 text-xs">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+
+                        <div class="flex justify-between items-center pb-3">
+                            <div>
+                                <span class="font-bold text-red-900">$258.76 </span>
+                                <span class="text-slate-500 text-sm line-through">$268.85</span>
+                            </div>
+
+                            <a href="" aria-label="Add To Cart">
+                            <i class="fa-solid fa-bag-shopping p-2 rounded-full hover:bg-red-100"></i>
+                            </a>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+     </section>
+
+     <!-- Deal -->
+
+     <section>
+        <div class="flex justify-between items-center m-10 ">
+            <div class="relative">
+                <img src="https://image.freepik.com/free-photo/excited-shopaholic-lady-with-many-shopping-bags-retail-time_274222-27942.jpg" alt="" width="710px"style=" height:416px;">
+                <div class="absolute top-10 left-6 p-5">
+                    <h1 class="font-bold text-4xl text-orange-100 mb-2">Women Clothing</h1>
+
+                    <p class="text-neutral-500 text-sm mb-2">Shirt & Bag</p>
+
+                    <p class="text-2xl text-orange-100 mb-2">Try something new on <br> vacation</p>
+
+                    <p class="text-red-500 font-bold text-lg mb-3">$189.0 <span class="text-neutral-500 text-sm ">$256.8</span></p>
+
+                    <p class="text-neutral-500 text-sm mb-1">Hurry Up! Offer End In:</p>
+
+                    <div class="mb-1 flex items-center space-x-3">
+                        <span class="bg-black p-2 text-white text-sm ">02</span> <span>:</span> <span class="bg-black p-2 text-white text-sm ">23</span> <span>:</span><span class="bg-black p-2 text-white text-sm ">58</span> <span>:</span> <span class="bg-black p-2 text-white text-sm ">25</span></div>
+                    <div class="flex space-x-8 text-xs text-neutral-500 mb-3 "><p>Days </p><p>Hours</p> <p>Mins</p> <p>Sec</p></div>
+                    <button class="text-lg text-orange-100  py-1 px-2 border-2 border-orange-100">Shop Now</button>
+                </div>
+            </div>
+
+            <div class="relative" style="height: 416px;">
+                <img src="https://thumbs.dreamstime.com/b/international-womens-day-sale-woman-clothes-accessories-spring-summer-collection-generative-ai-international-womens-day-sale-woman-277916301.jpg" alt="" width="710px" style=" height: 416px">
+                <div class="absolute top-10 left-6 p-5">
+                    <h1 class="font-bold text-4xl text-black mb-2">Deal of the Day</h1>
+
+                    <p class="text-slate-500 text-sm mb-2">Limited Edition</p>
+
+                    <p class="text-2xl mb-2">Summer Collection New <br> Morden Design</p>
+
+                    <p class="text-red-500 font-bold text-lg mb-3">$139.0 <span class="text-slate-500 text-sm ">$160.8</span></p>
+
+                    <p class="text-slate-500 text-sm mb-1">Hurry Up! Offer End In:</p>
+
+                    <div class="mb-1 flex items-center space-x-3">
+                        <span class="bg-black p-2 text-white text-sm ">02</span> <span>:</span> <span class="bg-black p-2 text-white text-sm ">23</span> <span>:</span><span class="bg-black p-2 text-white text-sm ">58</span> <span>:</span> <span class="bg-black p-2 text-white text-sm ">25</span></div>
+                    <div class="flex space-x-8 text-xs text-slate-500 mb-3 "><p>Days </p><p>Hours</p> <p>Mins</p> <p>Sec</p></div>
+                    <button class="text-lg text-black  py-1 px-2 border-2 border-black">Shop Now</button>
+                </div>
+            </div>
+        </div>
+     </section>
+
+     <!-- showcase -->
+      <section id="new">
+        <div class="flex ">
+            <div class="flex flex-col m-10 space-y-3">
+                <h1 class="font-bold text-2xl mb-2 bo">Hot Releases</h1>
+                <div class="flex items-center space-x-5 border-2 border-red-50 transform transition duration-300 hover:scale-110">
+                    <img src="image/showcase-img-1.jpg" alt="" width="100px">
+                    <div class="pr-10">
+                        <h4>Printed Casual bag</h4>
+                        <p class="text-red-500">$234.6 <span class="text-slate-500 text-sm">$366.5</span></p>
+                    </div>
+
+                </div>
+
+                <div class="flex items-center space-x-5 border-2 border-red-50 transform transition duration-300 hover:scale-110">
+                    <img src="image/showcase-img-9.jpg" alt="" width="100px">
+                    <div class="pr-10">
+                        <h4>Multi color Shirt</h4>
+                        <p class="text-red-500">$204.6 <span class="text-slate-500 text-sm">$266.5</span></p>
+                    </div>
+
+                </div>
+
+                <div class="flex items-center space-x-5 border-2 border-red-50 transform transition duration-300 hover:scale-110">
+                    <img src="image/showcase-img-7.jpg" alt="" width="100px">
+                    <div class="pr-10">
+                        <h4>Casual Shoes</h4>
+                        <p class="text-red-500">$254.1 <span class="text-slate-500 text-sm">$399.5</span></p>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- nxt col -->
+            <div class="flex flex-col m-10 space-y-3">
+                <h1 class="font-bold text-2xl mb-2">Deals & Outlet</h1>
+                <div class="flex items-center space-x-5 border-2 border-red-50 transform transition duration-300 hover:scale-110">
+                    <img src="image/showcase-img-6.jpg" alt="" width="100px">
+                    <div>
+                        <h4>Printed Casual shirt</h4>
+                        <p class="text-red-500">$244.6 <span class="text-slate-500 text-sm">$266.5</span></p>
+                    </div>
+
+                </div>
+
+                <div class="flex items-center space-x-5 border-2 border-red-50 transform transition duration-300 hover:scale-110">
+                    <img src="image/Screenshot 2025-01-19 224125.png" alt="" height="100px" width="100px">
+                    <div class="">
+                        <h4>Ruffled Solid long bag</h4>
+                        <p class="text-red-500">$262.6 <span class="text-slate-500 text-sm">$366.5</span></p>
+                    </div>
+
+                </div>
+
+                <div class="flex items-center space-x-5 border-2 border-red-50 transform transition duration-300 hover:scale-110">
+                    <img src="image/Screenshot 2025-01-19 224656.png" alt="" width="100px" height="100px">
+                    <div class="pr-10">
+                        <h4>Women Watch Gift Set</h4>
+                        <p class="text-red-500">$234.6 <span class="text-slate-500 text-sm">$366.5</span></p>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- 3 col -->
+            <div class="flex flex-col m-10 space-y-3">
+                <h1 class="font-bold text-2xl mb-2">Top Selling</h1>
+                <div class="flex items-center space-x-5 border-2 border-red-50 transform transition duration-300 hover:scale-110">
+                    <img src="image/showcase-img-3.jpg" alt="" width="100px">
+                    <div class="pr-10">
+                        <h4>Multi-color Casual bag</h4>
+                        <p class="text-red-500">$234.6 <span class="text-slate-500 text-sm">$366.5</span></p>
+                    </div>
+
+                </div>
+
+                <div class="flex items-center space-x-5 border-2 border-red-50 transform transition duration-300 hover:scale-110">
+                    <img src="image/showcase-img-5.jpg" alt="" width="100px">
+                    <div class="pr-10">
+                        <h4>Printed Casual Shirt</h4>
+                        <p class="text-red-500">$234.6 <span class="text-slate-500 text-sm">$366.5</span></p>
+                    </div>
+
+                </div>
+
+                <div class="flex items-center space-x-5 border-2 border-red-50 transform transition duration-300 hover:scale-110">
+                    <img src="image/Screenshot 2025-01-19 224904.png" alt="" width="100px">
+                    <div class="pr-10">
+                        <h4> Patterned Clogs</h4>
+                        <p class="text-red-500">$234.6 <span class="text-slate-500 text-sm">$366.5</span></p>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- 4th col -->
+            <div class="flex flex-col m-10 space-y-3">
+                <h1 class="font-bold text-2xl mb-2">Trendy</h1>
+                <div class="flex items-center space-x-5 border-2 border-red-50 transform transition duration-300 hover:scale-110">
+                    <img src="image/Screenshot 2025-01-19 230243.png" alt="" width="100px" height="130px">
+                    <div class="pr-10">
+                        <h4>T-shirt</h4>
+                        <p class="text-red-500">$234.6 <span class="text-slate-500 text-sm">$366.5</span></p>
+                    </div>
+
+                </div>
+
+                <div class="flex items-center space-x-5 border-2 border-red-50 transform transition duration-300 hover:scale-110">
+                    <img src="image/Screenshot 2025-01-19 230638.png" alt="" width="100px" height="130px">
+                    <div class="pr-10">
+                        <h4>Riffle Sleeve top</h4>
+                        <p class="text-red-500">$234.6 <span class="text-slate-500 text-sm">$366.5</span></p>
+                    </div>
+
+                </div>
+
+                <div class="flex items-center space-x-5 border-2 border-red-50 transform transition duration-300 hover:scale-110">
+                    <img src="image/jean.jpg" alt="" width="100px" height="130px">
+                    <div class="pr-10">
+                        <h4>Jeans</h4>
+                        <p class="text-red-500">$234.6 <span class="text-slate-500 text-sm">$366.5</span></p>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+      </section>
+
+      <!-- newsletter -->
+<section>
+    <div class=" flex space-x-32 mt-10 px-20 py-7 bg-rose-300 items-center">
+        <h3>
+            <img class="inline-block" src="image/icon-email.svg" style="width:40px;"  alt="">
+            Sign up to Newsletter 
+        </h3>
+
+        <p> Don't miss any updates & receive $25 coupon for first shopping.</p>
+
+        <divaction="" class="relative ">
+            <input type="text" class="p-2 pr-15 w-100 "  style="width:400px" placeholder="Enter your email">
+            <input type="submit"  value="Subscribe" class="bg-stone-950 text-white p-2 absolute -right-0 top-0">
+    </div>
+
+    </div>
+</section>
+
+<!-- footer -->
+<footer class="bg-stone-950 text-white">
+    <div class="flex justify-between bg-stone-950 text-white">
+        <div class=" space-y-3 p-10 px-20">
+            <h1 class="text-4xl text-rose-300">VelvEase</h1>
+        
+            <p class="font-bold mt-4 text-slate-500">Follow Us</p>
+            <div class="space-x-2 text-red-100">
+                <i class="fa-brands fa-facebook"></i>
+                <i class="fa-brands fa-twitter"></i>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-square-pinterest"></i>
+            </div>
+        </div>
+
+        <div class=" space-y-3 p-10 ">
+            
+            <h5 class="text-slate-500 font-bold">My Account</h5>
+            <p>Sign in</p>
+            <p>View Cart</p>
+            <p>Track My Order </p>
+            <p>Order</p>
+            
+        </div>
+        <div class=" space-y-3 p-10 ">
+            <h5 class="text-slate-500 font-bold">Discover</h5>
+            <p>Bottoms</p>
+            <p>Bags</p>
+            <p>T-shirts</p>
+            <p>Footwear</p>
+        </div>
+        <div class=" space-y-3 p-10 ">
+            <h5 class="text-slate-500 font-bold">Contact</h5>
+            <p><span class="font-bold "><i class="fa-solid fa-envelope"></i> </span> velvease@gmail.com</p>
+            <p><span class="font-bold"><i class="fa-solid fa-phone"></i> </span>+123 456 789</p>
+        </div>
+        
+    </div>
+    <hr>
+    <div class="flex justify-between px-20 py-5">
+        <h6>Copyright © 2025 VelvEase Store | Powered by VelvEase Store</h6>
+        <div class="space-x-3">
+            <i class="fa-brands fa-cc-visa"></i>
+            <i class="fa-brands fa-cc-mastercard"></i>
+            <i class="fa-brands fa-cc-mastercard"></i>
+            <i class="fa-brands fa-cc-amazon-pay"></i>
+        </div>
+    </div>
+</footer>
+
+
+
+   
+
+   
+</body>
+</html>
